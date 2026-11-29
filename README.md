@@ -1,2 +1,5 @@
-# ism2411-lab13
-Lab 13 - Retail Sales Explorer
+# ISM2411 Lab 13 - First DataFrame - Retail Sales Explorer
+
+Name: Ahmid Badat
+
+Run command: python3 explore.py
